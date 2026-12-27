@@ -1,11 +1,11 @@
-# My profile (sample: replace with your own)
+# My profile
 
-This repo is public, so do not put your phone number, email or home address here.
+This repo is public, so I have not put my phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Muhammad Waqar
+- Location: Pakistan (open to remote work)
+- Looking for: entry-level or intern roles in web development and AI
+- Skills: JavaScript, Git and GitHub
+- Currently learning: Python and Agentic AI through IEC AI Agentic Cohort 39
+- Projects: a coffee beans website built with JavaScript
 - Languages: Urdu, English
